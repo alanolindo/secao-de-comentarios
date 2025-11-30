@@ -1,0 +1,77 @@
+.avatar{
+    width: 50px;
+    height: 50px;
+    border-radius: 20px;
+}
+.container{
+    display: flex;
+    width: 960px;
+    height: 103px;
+    gap: 12px;
+    padding: 30px;
+    padding-left: 68px;
+    margin-bottom: 30px;
+}
+
+.like{
+    height: 29px;
+    width: 960px;
+    gap: 36px;
+    padding-top: 10px;
+    color: #61758A;
+    cursor: pointer;
+}
+
+.edit{
+    width: 960px;
+    height: 89px;
+    color: #61758A;
+    padding-top: 10px;
+}
+
+.icone{
+cursor: pointer;
+gap: 20px;
+font-size: 20px;
+}
+
+.enviar{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+ 
+}
+
+.enviar input {
+    width: 928px;
+    height: 48px;
+    border-radius: 7px;
+    background-color: #F0F2F5;
+    border: none;
+  outline: none;
+ margin-bottom: 10px;
+}
+
+.enviar button{
+    background-color: #0D80F2;
+    border: none;
+    cursor: pointer;
+    width: 84px;
+    height: 48px;
+    border-radius: 7px;
+    color: white;
+}
+
+.exit{
+    color: #61758A;
+    cursor: pointer;
+}
+
+.Titulo{
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 20px;
+}
